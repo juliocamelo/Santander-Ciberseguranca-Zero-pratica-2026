@@ -56,7 +56,7 @@ nmap -sV -p 21,80,139,445 192.168.56.101
 ```
 
 > 📸 **[INSIRA AQUI O PRINT DA SAÍDA DO NMAP]**
-> *Exemplo: `![Varredura Nmap](./img/01-nmap-scan.png)`*
+`![Varredura Nmap](./img/01-nmap-scan.png)`
 
 ---
 
