@@ -55,7 +55,7 @@ Para confirmar a conectividade e identificar os serviços ativos no alvo, foi ex
 nmap -sV -p 21,80,139,445 192.168.56.101
 ```
 
-> 📸 **[INSIRA AQUI O PRINT DA SAÍDA DO NMAP]**
+> 📸 **[PRINT DA SAÍDA DO NMAP]**
 ![Varredura Nmap](./img/01-nmap-scan.png)
 
 ---
@@ -107,8 +107,8 @@ O serviço `vsftpd` (porta 21) foi alvo de um ataque de dicionário cruzando tod
   ftp 192.168.56.101
   ```
 
-> 📸 **[INSIRA AQUI O PRINT DO MEDUSA ENCONTRANDO A SENHA FTP E DO LOGIN REALIZADO]**
-> *Exemplo: `![Ataque FTP](./img/02-medusa-ftp.png)`*
+> 📸 **[PRINT DO MEDUSA ENCONTRANDO A SENHA FTP E DO LOGIN REALIZADO]**
+![Ataque FTP](./img/02-medusa-ftp.png)
 
 ---
 
@@ -120,8 +120,8 @@ Neste cenário, automatizamos tentativas de autenticação em formulário Web **
   1. Acesso à URL `http://192.168.56.101/dvwa/` e tente acessar o sistema com usuário e senha aleatórios.
   2. Extração das requisições Form data através do método POST via ferramentas de desenvolvedor do navegador (`F12`).
   
-> 📸 **[INSIRA AQUI O PRINT DO NAVEGADOR COM A FERRAMENTA DE DESENVOLVEDOR]**
-> *Exemplo: `![Ataque DVWA](./img/03-hydra-dvwa-browser.png)`*
+> 📸 **[PRINT DO NAVEGADOR COM A FERRAMENTA DE DESENVOLVEDOR]**
+![Ataque DVWA](./img/03-hydra-dvwa-browser.png)
 
 * **Comando executado:**
   ```bash
@@ -136,8 +136,8 @@ Neste cenário, automatizamos tentativas de autenticação em formulário Web **
 * **Resultado e Validação de Acesso:**
   Usuário `admin` e senha `password` foi descoberta e validada diretamente na interface web do DVWA, exibindo a mensagem de boas-vindas da área restrita.
 
-> 📸 **[INSIRA AQUI O PRINT DO MEDUSA NO WEB-FORM E DA TELA DE SUCESSO NO DVWA]**
-> *Exemplo: `![Ataque DVWA](./img/04-hydra-dvwa.png)`*
+> 📸 **[PRINT DO HYDRA NO WEB-FORM E DA TELA DE SUCESSO NO DVWA]**
+![Ataque DVWA](./img/04-hydra-dvwa.png)
 
 ---
 
@@ -187,8 +187,8 @@ Diferente da força bruta tradicional, o **Password Spraying** testa **uma únic
   smbclient -L //192.168.56.101 -U msfadmin%msfadmin
   ```
 
-> 📸 **[INSIRA AQUI O PRINT DO ENUM4LINUX, DO MEDUSA SMB E DO SMBCLIENT]**
-> *Exemplo: `![Ataque SMB](./img/05-medusa-smb.png)`*
+> 📸 **[PRINT DO ENUM4LINUX, DO MEDUSA SMB E DO SMBCLIENT]**
+![Ataque SMB](./img/05-medusa-smb.png)
 
 ---
 
